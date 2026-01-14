@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dashboard Saya</h1>
+            <div id="weather-widget">
+                <p>Memuat cuaca...</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="todo-section">
+                <h2>Daftar Tugas</h2>
+                <div class="input-group">
+                    <input type="text" id="todo-input" placeholder="Apa yang ingin dikerjakan?">
+                    <button id="add-btn">Tambah</button>
+                </div>
+
+                <ul id="todo-list">
+                </ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
